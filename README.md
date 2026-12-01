@@ -20,3 +20,7 @@ $ yarn generate
 ```
 
 For detailed explanation on how things work, check out [Nuxt.js docs](https://nuxtjs.org).
+
+## License
+This project is licensed under the **Business Source License 1.1 (BSL 1.1)**.
+See the [LICENSE](./LICENSE) file for the full text.
