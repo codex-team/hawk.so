@@ -1,8 +1,8 @@
 {
   "name": "hawk-yard",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "private": true,
-  "license": "AGPL-3.0-only",
+  "license": "BUSL-1.1",
   "scripts": {
     "dev": "nuxt",
     "build": "nuxt build",
